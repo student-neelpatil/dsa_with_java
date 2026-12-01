@@ -35,10 +35,12 @@ package LinkedList.SinglyLinkedList;
         
         if(head==null){
             head=node;
+            return;
         }
 
         if(head==tail && tail==null){
             insertAtbeginning(element);
+            return;
         }
 
         Node curr=head;
@@ -79,6 +81,7 @@ package LinkedList.SinglyLinkedList;
         if(head==null){
             head=node;
             tail=node;
+            return;
         }
 
         node.next=head;

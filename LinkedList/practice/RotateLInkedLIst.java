@@ -1,5 +1,8 @@
-package LinkedList.practice;
+
 
 public class RotateLInkedLIst {
     
+    public static void RotateList(){
+        
+    }
 }

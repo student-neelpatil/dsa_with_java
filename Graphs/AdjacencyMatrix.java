@@ -19,7 +19,7 @@ public class AdjacencyMatrix {
         for(int i=0;i<vertices;i++){
             System.out.print(i+1+"th row : ");
             for(int j=0;j<vertices;j++){
-                 System.out.print(" "+this.matrix[i][j]+",");
+                 System.out.print(" |"+this.matrix[i][j]+"|");
             }
 
             System.out.println("");

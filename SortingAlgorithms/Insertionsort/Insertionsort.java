@@ -12,7 +12,7 @@ public class Insertionsort {
 
     public static int[] insertionsort(int []arr){
 
-        for(int i=0;i<arr.length-1;i++){
+        for(int i=0;i<=arr.length-2;i++){
             //here we have to use backward looping
             for(int j=i+1;j>0;j--){
                 
